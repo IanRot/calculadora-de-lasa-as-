@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Tareas</title>
+    <link rel="stylesheet" href="stylev.css">
+</head>
+<body>
+
+    <h1>Gestión de Tareas Académicas</h1>
+
+   
+    <form id="taskForm">
+
+        <input type="hidden" id="taskId">
+
+        <label>Fecha de entrega</label>
+        <input type="date" id="fecha" required>
+
+        <label>Materia</label>
+        <input type="text" id="materia" required>
+
+        <label>Prioridad</label>
+        <select id="prioridad" required>
+            <option value="">Seleccione</option>
+            <option value="Baja">Baja</option>
+            <option value="Media">Media</option>
+            <option value="Alta">Alta</option>
+        </select>
+
+        <label>Título</label>
+        <input type="text" id="titulo" required>
+
+        <label>Descripción</label>
+        <textarea id="descripcion" required></textarea>
+
+        <button type="submit">Guardar</button>
+
+    </form>
+
+    <hr>
+
+    
+    <div id="tasksContainer">
+        
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
